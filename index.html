@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Головна — Мій перший сайт · Бояркін Ярослав</title>
+  <link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <div>
+    <h1>Бояркін Ярослав</h1>
+    <h2>Портфоліо з веброзробки · 21-ІСТ</h2>
+    </div>
+      <div class="square" aria-hidden="true">
+    </div>
+    </div>
+  </header>
+  <nav aria-label="Меню сайту">
+    <div class="nav-inner">
+    <ul>
+      <li>
+    <a href="index.html" aria-current="page">Головна</a>
+    </li>
+<li>
+    <a href="info.html">Про мене</a>
+    </li>
+<li>
+    <a href="gallery.html">Галерея</a>
+    </li>
+<li>
+    <a href="form.html">Контакти</a>
+    </li>
+    </ul>
+    <form class="login" action="#" onsubmit="event.preventDefault(); this.reset(); this.querySelector('output').textContent='Навчальну форму входу заповнено.'">
+      <input type="text" aria-label="Логін" placeholder="Логін" autocomplete="username" required>
+      <input type="password" aria-label="Пароль" placeholder="Пароль" autocomplete="current-password" required>
+      <input type="submit" value="Увійти">
+      <output aria-live="polite"></output>
+    </form>
+  </div>
+    </nav>
+  <main class="index">
+    <h2>Моя вебгалерея</h2>
+    <p>Це моє портфоліо з веброзробки. На прикладі галереї пейзажів я показую, як працюють HTML, стилі CSS та анімація.</p>
+    <div class="inline-img">
+<figure>
+    <img src="images/1.jpg" alt="Озеро за лісистими схилами гір">
+    <figcaption>Гірська долина</figcaption>
+    </figure>
+<figure>
+    <img src="images/2.jpg" alt="Світло між стовбурами дерев у лісі">
+    <figcaption>Тиша лісу</figcaption>
+    </figure>
+<figure>
+    <img src="images/3.jpg" alt="Дерев’яний будиночок на березі гірського озера">
+    <figcaption>Біля води</figcaption>
+    </figure>
+</div>
+    <p lang="la">Sed dignissim sem vel ligula feugiat, eget posuere purus tincidunt. Integer finibus augue sed quam viverra, ut placerat justo consequat. Mauris tincidunt sapien quis nibh suscipit, in sodales odio facilisis.</p>
+    <p lang="la">Mauris tincidunt sapien quis nibh suscipit, in sodales odio facilisis. Nam interdum sapien a libero aliquet, at blandit quam consequat. Praesent euismod est vitae libero interdum, ac gravida erat fermentum.</p>
+  </main>
+  <footer>
+    <p>Copyright 2025 · Бояркін Ярослав</p>
+    </footer>
+</body>
+</html>

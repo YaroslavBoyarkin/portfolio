@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — Мій перший сайт · Бояркін Ярослав</title>
+  <link rel="stylesheet" href="css/normalize.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="masthead">
+      <div>
+    <h1>Бояркін Ярослав</h1>
+    <h2>Портфоліо з веброзробки · 21-ІСТ</h2>
+    </div>
+      
+    </div>
+  </header>
+  <nav aria-label="Меню сайту">
+    <div class="nav-inner">
+    <ul>
+      <li>
+    <a href="index.html">Головна</a>
+    </li>
+<li>
+    <a href="info.html">Про мене</a>
+    </li>
+<li>
+    <a href="gallery.html">Галерея</a>
+    </li>
+<li>
+    <a href="form.html" aria-current="page">Контакти</a>
+    </li>
+    </ul>
+    
+  </div>
+    </nav>
+  <main class="form">
+    <h2>Залишити коментар</h2>
+    <p lang="la">Praesent euismod est vitae libero interdum, ac gravida erat fermentum. Sed dignissim sem vel ligula feugiat, eget posuere purus tincidunt.</p>
+    <form id="comment" name="comment" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('output').textContent='Коментар перевірено. Це навчальна форма.'">
+      <label for="author">Ім’я</label>
+      <input id="author" name="author" type="text" size="25" autocomplete="name" required>
+      <label for="email">Пошта</label>
+      <input id="email" name="email" type="email" size="25" autocomplete="email" required>
+      <label for="comment-text">Коментар</label>
+      <textarea id="comment-text" name="comment" rows="8" cols="48" required>
+    </textarea>
+      <input type="submit" value="Надіслати">
+      <output aria-live="polite"></output>
+    </form>
+  </main>
+  <footer>
+    <p>Copyright 2025 · Бояркін Ярослав</p>
+    </footer>
+</body>
+</html>
