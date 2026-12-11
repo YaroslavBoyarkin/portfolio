@@ -6,6 +6,7 @@
   <title>Контакти — Мій перший сайт · Бояркін Ярослав</title>
   <link rel="stylesheet" href="css/normalize.css">
 <link rel="stylesheet" href="css/style.css">
+  <script src="validation.js" defer></script>
 </head>
 <body>
   <header>
@@ -38,21 +39,20 @@
     </nav>
   <main class="form">
     <h2>Залишити коментар</h2>
-    <p lang="la">Praesent euismod est vitae libero interdum, ac gravida erat fermentum. Sed dignissim sem vel ligula feugiat, eget posuere purus tincidunt.</p>
-    <form id="comment" name="comment" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('output').textContent='Коментар перевірено. Це навчальна форма.'">
+    <p class="detail">Це навчальна форма для відгуку про портфоліо. Введи ім’я, електронну адресу та коментар. Кнопка перевірить заповнені поля. Дані залишаться у твоєму браузері.</p>
+    <form id="comment" name="comment" action="#" method="post" onsubmit="event.preventDefault(); this.querySelector('output').textContent='Усі поля заповнено. Дякую за відгук!'">
       <label for="author">Ім’я</label>
       <input id="author" name="author" type="text" size="25" autocomplete="name" required>
-      <label for="email">Пошта</label>
+      <label for="email">Електронна адреса</label>
       <input id="email" name="email" type="email" size="25" autocomplete="email" required>
       <label for="comment-text">Коментар</label>
-      <textarea id="comment-text" name="comment" rows="8" cols="48" required>
-    </textarea>
-      <input type="submit" value="Надіслати">
+      <textarea id="comment-text" name="comment" rows="8" cols="48" required></textarea>
+      <input type="submit" value="Перевірити коментар">
       <output aria-live="polite"></output>
     </form>
   </main>
   <footer>
-    <p>Copyright 2025 · Бояркін Ярослав</p>
+    <p>© 2025 Ярослав Бояркін</p>
     </footer>
 </body>
 </html>

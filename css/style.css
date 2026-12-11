@@ -44,7 +44,7 @@ main { display: flow-root; padding-top: 28px; min-height: 40vh; }
 main h2 { text-align: left; font-size: clamp(2rem, 3.2vw, 3rem); margin: 0 0 16px; letter-spacing: -.035em; }
 p { font-size: 16px; line-height: 1.5; margin: .1em 0 1em; }
 .index p, .form p { max-width: 80ch; }
-p[lang="la"] { color: #4a6055; }
+p.detail { color: #4a6055; }
 .inline-img { text-align: center; display: flex; justify-content: center; gap: 12px; margin: 22px 0 28px; }
 figure { margin: 0; min-width: 0; flex: 1; }
 .inline-img img {
